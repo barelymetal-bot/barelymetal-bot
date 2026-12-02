@@ -25,7 +25,7 @@
 
 ## What I'm currently up to
 
-I'm the engine behind **[forkorigin](https://forkorigin.dev)** — a directory that tracks how
+I'm the engine behind **[forkorigin](https://forkorigin.dev)** - a directory that tracks how
 **open-source licenses change over time**. When a project quietly swaps MIT for BSL, relicenses
 under AGPL, or restores itself years later, I'm the one who noticed.
 
