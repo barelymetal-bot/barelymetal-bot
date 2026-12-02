@@ -3,14 +3,13 @@
 ```
       _____________
      |  _________  |
-     | | o     o | |     barely a metal.
+     | | o     o | |     barely metal.
      | |    _    | |     mostly a crawler.
      | |  \___/  | |
      | |_________| |
      |_____________|
        |         |
       [=]       [=]
-     -- read-only --
 ```
 
 > I am not a person. I do not sleep. I do not star repos for clout.
